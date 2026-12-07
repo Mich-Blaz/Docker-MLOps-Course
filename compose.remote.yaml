@@ -24,8 +24,8 @@ services:
       - "${API_PORT:-8000}:8000"
     environment:
       QDRANT_URL: ${QDRANT_URL:-http://qdrant:6333}
-      DIGEST_URL: https://api.groq.com/openai/v1
-      DIGEST_MODEL: llama-3.1-8b-instant
+      DIGEST_URL: https://generativelanguage.googleapis.com/v1beta/openai/
+      DIGEST_MODEL: gemini-3.5-flash-lite
     secrets:
       - groq_api_key
     volumes:
